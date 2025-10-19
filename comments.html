@@ -1,0 +1,56 @@
+<!-- FILE: comments.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Comments — LenzBoss Studios</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">LB<span class="brand-dot">.</span></a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="galleries.html">Galleries</a>
+        <a href="crew.html">Crew</a>
+        <a href="comments.html" class="active">Comments</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-comments">
+    <h1>Comments & Requests</h1>
+    <p>Send feedback, request prints, or ask about bookings. Comments are stored locally on this browser. To receive messages by email or to store them on the server, connect the form to a backend or Google Forms.</p>
+
+    <form id="commentFormLocal" class="comment-form">
+      <label for="cname">Name</label>
+      <input id="cname" type="text" placeholder="Your name" required>
+      <label for="cphone">Phone / WhatsApp</label>
+      <input id="cphone" type="text" placeholder="+234...">
+      <label for="cmessage">Message</label>
+      <textarea id="cmessage" rows="5" placeholder="Tell us what you need" required></textarea>
+      <div class="form-row">
+        <button type="submit" class="btn primary">Send</button>
+        <button type="button" id="clearLocal" class="btn ghost">Clear saved</button>
+      </div>
+    </form>
+
+    <div class="comments-list" id="localComments"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="yr4"></span> LenzBoss Studios</div>
+      <div class="socials">
+        <a href="https://instagram.com/lenzboss" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://facebook.com/lenzboss" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://wa.me/2348000000000" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
